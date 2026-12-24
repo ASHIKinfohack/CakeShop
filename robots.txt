@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cakeshop.example.com/sitemap.xml
